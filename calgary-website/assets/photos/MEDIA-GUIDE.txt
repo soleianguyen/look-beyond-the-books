@@ -1,0 +1,33 @@
+IMAGE AND VIDEO PLACEHOLDERS
+
+Each WebP file is currently a rectangular placeholder. Replace it with a real image using the same file name. Each library has up to five images.
+
+central-01.webp: Central Library exterior
+central-02.webp: Historical photograph — 1963
+central-03.webp: Historical photograph — 1974–2016
+central-04.webp: Timber entry arch and hexagonal facade
+central-05.webp: Historical photograph — 2013–2018
+memorial-01.webp: Memorial Park Library exterior
+memorial-02.webp: Historical photograph — 1906
+memorial-03.webp: Historical photograph — 1906-1908
+memorial-04.webp: Columns and sandstone facade
+memorial-05.webp: Historical photograph — 1912
+fish-01.webp: Fish Creek Library exterior
+fish-02.webp: Historical photograph — 1983
+fish-03.webp: Historical photograph — 1985
+fish-04.webp: Pyramid-shaped glass roof
+fish-05.webp: Historical photograph — 2024
+louise-01.webp: Louise Riley Library exterior
+louise-02.webp: Historical photograph — 1943
+louise-03.webp: Historical photograph — 1959
+louise-04.webp: Windows and natural light
+louise-05.webp: Entrance and community spaces
+giuffre-01.webp: Giuffre Family Library exterior
+giuffre-02.webp: Archival photograph — 1954
+giuffre-03.webp: Archival photograph — 1985
+giuffre-04.webp: Rooftop patio and stairs
+giuffre-05.webp: Archival photograph — 2018
+
+Video: use MP4 (H.264) or WebM for the web. GIF is an animated image format and is generally unsuitable for long videos or videos with sound.
+There is no video yet. Place an MP4 file at assets/library-film.mp4, then add src="assets/library-film.mp4" to the video tag in index.html.
+After replacing a placeholder, update the alt attribute in the HTML file to describe the actual image.
