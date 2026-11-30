@@ -1,0 +1,33 @@
+ẢNH VÀ VIDEO GIỮ CHỖ
+
+Mỗi file WebP hiện là ảnh giữ chỗ hình chữ nhật; hãy thay bằng ảnh thật, giữ nguyên tên file. Mỗi thư viện có tối đa 5 ảnh.
+
+central-01.webp: Central Library exterior
+central-02.webp: Historical photograph — 1963
+central-03.webp: Historical photograph — 1974–2016
+central-04.webp: Timber entry arch and hexagonal facade
+central-05.webp: Historical photograph — 2013–2018
+memorial-01.webp: Memorial Park Library exterior
+memorial-02.webp: Historical photograph — 1906
+memorial-03.webp: Historical photograph — 1906-1908
+memorial-04.webp: Columns and sandstone facade
+memorial-05.webp: Historical photograph — 1912
+fish-01.webp: Fish Creek Library exterior
+fish-02.webp: Historical photograph — 1983
+fish-03.webp: Historical photograph — 1985
+fish-04.webp: Pyramid-shaped glass roof
+fish-05.webp: Historical photograph — 2024
+louise-01.webp: Louise Riley Library exterior
+louise-02.webp: Historical photograph — 1943
+louise-03.webp: Historical photograph — 1959
+louise-04.webp: Windows and natural light
+louise-05.webp: Entrance and community spaces
+giuffre-01.webp: Giuffre Family Library exterior
+giuffre-02.webp: Archival photograph — 1954
+giuffre-03.webp: Archival photograph — 1985
+giuffre-04.webp: Rooftop patio and stairs
+giuffre-05.webp: Archival photograph — 2018
+
+Video: dùng file MP4 (H.264) hoặc WebM cho web; GIF là ảnh động, thường không phù hợp cho phim dài hoặc có âm thanh.
+Hiện chưa có video thật. Đặt file MP4 vào assets/library-film.mp4, rồi thêm src="assets/library-film.mp4" vào thẻ video trong index.html.
+Sau khi thay ảnh giữ chỗ, hãy sửa thuộc tính alt trong file HTML để mô tả ảnh thật.
