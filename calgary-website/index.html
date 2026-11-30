@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Look Beyond The Books</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="home">
+    <nav class="nav"><a class="brand" href="#home"><img src="assets/logo.webp" alt=""> LOOK BEYOND THE BOOKS</a><div><a href="#explore">EXPLORE</a><a href="#map">MAP</a><a href="#libraries">LIBRARIES</a><a href="#about">ABOUT</a><a class="outline" href="#contact">CONTACT US</a></div></nav>
+    <div class="hero"><p class="eyebrow">CALGARY / ARCHITECTURE / DISCOVERY</p><h1>DISCOVER CALGARY<br>THROUGH ITS LIBRARIES</h1><p>Explore five Calgary libraries through architecture, history, community, and place. Use the interactive map to begin your self-guided discovery.</p><a class="button light" href="#map">EXPLORE CALGARY ↗</a><p class="eyebrow hero-note">5 FEATURED LIBRARIES &nbsp; • &nbsp; SELF-GUIDED EXPLORATION &nbsp; • &nbsp; ARCHITECTURE GUIDE</p>
+    <div class="hero-cards"><a href="#map"><span>01</span><h3>EXPLORE BY MAP</h3><p>Use the interactive map to find all five libraries across Calgary.</p>↗</a><a href="#libraries"><span>02</span><h3>EXPLORE BY LIBRARY</h3><p>Choose a library and discover its architecture, story, and defining features.</p>↗</a><a href="#libraries"><span>03</span><h3>FEATURED LIBRARIES</h3><p>Begin with five distinct Calgary libraries, each offering a different architectural perspective.</p>↗</a></div></div>
+  </header>
+  <main>
+    <section class="intro" id="about"><p class="eyebrow">01 / THE IDEA</p><h2>YOU MAY KNOW THE LIBRARIES.<br>BUT HAVE YOU REALLY LOOKED AT THEM?</h2><p>Look Beyond The Books turns familiar public spaces into an architectural discovery experience — combining photography, local exploration, and short visual stories.</p></section>
+    <section class="map-intro" id="explore"><div><p class="eyebrow">02 / EXPLORE THE MAP</p><h2>FIVE LIBRARIES.<br>ONE CITY TO READ.</h2><p>Use the interactive map to discover where each library sits in Calgary and how architecture responds to its neighbourhood.</p><a class="button" href="#map">OPEN INTERACTIVE MAP ↗</a></div><div class="map-visual"><a href="central.html">Central Library</a><a href="memorial.html">Memorial Park Library</a><a href="fish.html">Fish Creek Library</a><a href="louise.html">Louise Riley Library</a><a href="giuffre.html">Giuffre Family Library</a></div></section>
+    <section class="libraries" id="libraries"><p class="eyebrow">03 / FIVE LIBRARIES</p><h2>CHOOSE WHAT YOU WANT TO NOTICE.</h2><div class="library-cards"><a href="central.html"><div class="placeholder">ARCHITECTURE IMAGE</div><p>01</p><h3>CENTRAL</h3><small>CONNECTION</small><p>↗</p></a><a href="memorial.html"><div class="placeholder">ARCHITECTURE IMAGE</div><p>02</p><h3>MEMORIAL PARK</h3><small>HISTORY</small><p>↗</p></a><a href="fish.html"><div class="placeholder">ARCHITECTURE IMAGE</div><p>03</p><h3>FISH CREEK</h3><small>MOUNTAIN</small><p>↗</p></a><a href="louise.html"><div class="placeholder">ARCHITECTURE IMAGE</div><p>04</p><h3>LOUISE RILEY</h3><small>COMMUNITY</small><p>↗</p></a><a href="giuffre.html"><div class="placeholder">ARCHITECTURE IMAGE</div><p>05</p><h3>GIUFFRE FAMILY</h3><small>LANDSCAPE</small><p>↗</p></a></div></section>
+    <section class="how"><p class="eyebrow">04 / HOW TO EXPLORE</p><h2>LOOK. DISCOVER. VISIT. PHOTOGRAPH.</h2><div class="how-cards"><div><p>01</p><h3>LOOK</h3><p>Start with a familiar building.</p></div><div><p>02</p><h3>DISCOVER</h3><p>Reveal the design details.</p></div><div><p>03</p><h3>VISIT</h3><p>Use the guide on location.</p></div><div><p>04</p><h3>PHOTOGRAPH</h3><p>Capture what you noticed.</p></div></div></section>
+    <section class="map-section" id="map"><p class="eyebrow">INTERACTIVE MAP</p><h2>FIND THE FIVE LIBRARIES<br>ACROSS CALGARY.</h2><p>Select a library to see its location on the interactive map.</p><div class="map-layout"><div class="map-sidebar"><p class="eyebrow">INTERACTIVE MAP</p><h2>Explore Calgary through five libraries.</h2><p>Select a library or a coloured circle to see its location. Drag the map or use + and − to explore.</p><p class="eyebrow">LIBRARY SYMBOLS</p><button id="central"><span class="map-symbol central-color">01</span> Central Library <small>Connection</small></button><button id="memorial"><span class="map-symbol memorial-color">02</span> Memorial Park Library <small>History</small></button><button id="fish"><span class="map-symbol fish-color">03</span> Fish Creek Library <small>Mountain</small></button><button id="louise"><span class="map-symbol louise-color">04</span> Louise Riley Library <small>Community</small></button><button id="giuffre"><span class="map-symbol giuffre-color">05</span> Giuffre Family Library <small>Landscape</small></button><div class="info"><p class="eyebrow">SELECTED LIBRARY</p><h3 id="library-name">Central Library</h3><p id="library-description">Connection — architecture connecting a city.</p><p id="library-address">800 3 St SE, Calgary, AB T2G 2E7</p><a id="library-details" href="central.html">Explore this library ↗</a><br><a id="online-map" href="https://www.google.com/maps/search/?api=1&amp;query=Central+Library+Calgary" target="_blank">Open in Google Maps ↗</a></div></div><div class="map-window"><div id="live-map" aria-label="Interactive map showing five Calgary libraries"></div></div></div></section>
+    <section class="contact" id="contact"><div><p class="eyebrow">PLAN YOUR VISIT</p><h2>READY TO LOOK CLOSER?</h2><p>Explore the five libraries and plan a visit using the Calgary Public Library website.</p><a class="button" href="https://www.calgarylibrary.ca/your-library/locations" target="_blank">LIBRARY LOCATIONS ↗</a></div><div class="contact-card"><h3>MAKE THE VISIT EASY.</h3><p>Find locations and check current visitor information before you go.</p><a href="#map">Explore the map ↗</a></div></section>
+    <section class="film">
+      <div>
+        <p class="eyebrow">05 / A VISUAL JOURNEY</p>
+        <h2>SEE THE CITY<br>THROUGH ITS LIBRARIES.</h2>
+        <p>Explore form, material, light, and landscape across all five locations.</p>
+        <a class="button light" href="#film-video">WATCH THE FILM ▶</a>
+      </div>
+      <div class="film-player">
+        <!-- Add src="assets/library-film.mp4" after placing the video in the assets folder. -->
+        <video id="film-video" controls width="700" height="394"></video>
+        <p>Video coming soon.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div><h2>LOOK BEYOND<br>THE BOOKS</h2><p>Discover Calgary through library architecture.</p></div><div><p class="eyebrow">EXPLORE</p><p><a href="#explore">Explore the Campaign</a></p><p><a href="#map">Interactive Map</a></p><p><a href="#about">About the Project</a></p></div><div><p class="eyebrow">LIBRARIES</p><p>Central Library</p><p>Memorial Park</p><p>Fish Creek</p><p>Louise Riley</p><p>Giuffre Family</p></div><a class="button light" href="#map">OPEN MAP ↗</a></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

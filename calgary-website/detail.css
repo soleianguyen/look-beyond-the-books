@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    color: #022b3a;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+}
+h1, h2 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    line-height: 1.3;
+}
+h1 {
+    font-size: 58px;
+    margin: 1.5rem 0;
+}
+h2 {
+    font-size: 40px;
+    margin: 1rem 0 2rem;
+}
+h3 { line-height: 1.3; }
+a { color: #022b3a; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.nav {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5%;
+    font-size: 12px;
+}
+.nav div { display: flex; gap: 1rem; align-items: center; }
+.brand { font-size: 15px; font-weight: bold; }
+.button {
+    display: inline-block;
+    background-color: #022b3a;
+    color: white;
+    border-radius: 30px;
+    padding: 0.85rem 1.3rem;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 1.5rem;
+}
+.button.light { background-color: white; color: #022b3a; }
+.eyebrow { font-size: 11px; font-weight: bold; color: #1f7a8c; }
+.detail-hero {
+    background-color: #bfdbf7;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+    padding: 5rem 7%;
+}
+.detail-image {
+    height: 450px;
+    background-color: #3c647f;
+    border-radius: 42px;
+    color: white;
+    padding: 1.5rem;
+    font-size: 10px;
+}
+.detail-map-link { display: inline-block; margin-top: 1rem; color: #1f7a8c; text-decoration: underline; }
+.detail-story { background-color: #e1e5f2; padding: 5rem 7%; }
+.detail-story h2 { max-width: 900px; font-size: 32px; }
+.library-content { padding: 4rem 7%; background-color: white; }
+.library-content:nth-child(even) { background-color: #f8f9f6; }
+.content-inner { max-width: 850px; margin: 0 auto; }
+.content-inner h2 { margin-top: 0; margin-bottom: 2rem; }
+.content-inner h3 { margin-top: 2rem; margin-bottom: 0.5rem; font-size: 1.2rem; }
+.content-inner p { line-height: 180%; margin-top: 0.5rem; margin-bottom: 1rem; }
+.content-inner .source-note { font-size: 0.9rem; margin-bottom: 0.25rem; }
+.detail-next { padding: 5rem 7%; background-color: white; }
+.detail-links { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 1fr; gap: 1rem; }
+.detail-links a { background-color: #f0f5fa; border: 1px solid #bfdbf7; border-radius: 22px; padding: 1.5rem; }
+.detail-links a:hover { background-color: #bfdbf7; }
+footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: 4rem 5%;
+    font-size: 13px;
+    background-color: #022b3a;
+    color: white;
+}
+footer h2 { font-size: 28px; margin: 0; }
+footer a { color: white; }
+footer .button.light { color: #022b3a; }
+@media screen and (max-width: 800px) {
+    h1 { font-size: 38px; }
+    h2 { font-size: 28px; }
+    .nav, .nav div { display: block; }
+    .nav div a { display: inline-block; margin: 1rem 0.7rem 0 0; }
+    .detail-hero { display: block; }
+    .detail-image { margin-top: 2rem; height: 300px; }
+    .detail-links { grid-template-columns: 1fr 1fr; }
+    footer { display: block; }
+    footer div { margin-bottom: 2rem; }
+}
+
+/* Library pages on tablets and phones. */
+@media screen and (max-width: 1100px) {
+    .nav, .nav div { display: block; }
+    .nav div a { display: inline-block; margin: 0.5rem 0.8rem 0.5rem 0; }
+}
+@media screen and (max-width: 800px) {
+    .nav { padding: 1.25rem 5%; }
+    .nav div { margin-top: 0.5rem; }
+    .detail-hero, .detail-story, .library-content, .detail-next { padding: 3rem 5%; }
+    .detail-hero h1 { font-size: 38px; }
+    .detail-story h2 { font-size: 26px; }
+    .detail-image { height: 260px; border-radius: 30px; }
+    .detail-links { gap: 1rem; }
+    .detail-links a { padding: 1rem; }
+}
+@media screen and (max-width: 400px) {
+    .detail-hero h1 { font-size: 32px; }
+    .detail-story h2, .content-inner h2, .detail-next h2 { font-size: 24px; }
+    .detail-links { grid-template-columns: 1fr; }
+}
+
+/* Keep the library navigation and cards readable on phones. */
+@media screen and (max-width: 480px) {
+    .nav div a { display: block; margin: 0.75rem 0; }
+    .nav div a.button { display: inline-block; }
+    .detail-hero h1 { font-size: 32px; }
+    .detail-story h2, .content-inner h2, .detail-next h2 { font-size: 24px; }
+    .detail-links { grid-template-columns: 1fr; }
+}
+
+/* Photos: replace the placeholder WebP files in assets/photos. */
+.photo-slot { margin: 2rem 0; background-color: #e1e5f2; border-radius: 30px; padding: 1rem; }
+.photo-slot img { display: block; width: 100%; height: auto; background-color: white; }
+.photo-slot figcaption { margin-top: 0.5rem; color: #022b3a; font-size: 0.9rem; }
+.photo-hero { margin: 0; }
+@media screen and (max-width: 800px) {
+    .photo-hero { margin-top: 2rem; }
+}
+
+/* Simple rectangular placeholders for library photos. */
+.photo-slot { background-color: transparent; border-radius: 0; padding: 0; }
+.photo-slot img { background-color: #3c647f; }
+
+/* Text on the left and the photo on the right. */
+.content-inner {
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+.content-inner .photo-slot { margin: 0; }
+@media screen and (max-width: 800px) {
+    .content-inner { display: block; }
+    .content-inner .photo-slot { margin-top: 2rem; }
+}
+
+/* Float the image right so long text continues underneath it. */
+.content-inner { display: block; }
+.content-inner .photo-slot {
+    float: right;
+    width: 48%;
+    margin: 0 0 1.5rem 3%;
+}
+.clear-photo { clear: both; }
+@media screen and (max-width: 800px) {
+    .content-inner { display: flex; flex-direction: column-reverse; }
+    .content-inner .photo-slot {
+        float: none;
+        width: 100%;
+        margin: 2rem 0 0;
+    }
+}
+
+/* Giuffre Library history timeline */
+.history-section { background-color: #f8f9f6; padding: 5rem 7%; }
+.history-inner { max-width: 1200px; margin: 0 auto; }
+.history-inner h2 { margin: 0.5rem 0; }
+.history-timeline { border-top: 1px solid #a9bcc4; margin-top: 2rem; padding-top: 2rem; }
+.history-event { display: flex; gap: 3rem; }
+.history-copy { position: relative; width: 52%; border-left: 1px solid #84a5b6; padding: 0 1rem 3rem 2rem; }
+.history-dot { position: absolute; top: 0.3rem; left: -0.4rem; width: 0.8rem; height: 0.8rem; border: 2px solid #3c647f; border-radius: 50%; background-color: #f8f9f6; }
+.history-copy h3 { color: #3c647f; font-size: 42px; line-height: 1; margin: 0 0 0.5rem; }
+.history-copy h4 { font-size: 21px; margin: 0 0 0.75rem; }
+.history-copy p { line-height: 1.6; }
+.history-copy a { color: #3c647f; font-size: 13px; text-decoration: underline; }
+.history-photo { width: 48%; margin: 0 0 3rem; }
+.history-photo img { display: block; width: 100%; height: auto; }
+.history-photo figcaption { font-size: 13px; margin-top: 0.5rem; }
+.history-today { background-color: #022b3a; color: white; padding: 2rem; border-radius: 4px; }
+.history-today h3 { font-size: 26px; margin: 0.5rem 0; }
+.history-today h4 { margin-bottom: 0; }
+.history-today a { color: white; text-decoration: underline; }
+@media screen and (max-width: 800px) {
+    .history-section { padding: 3rem 5%; }
+    .history-event { display: block; }
+    .history-copy { width: 100%; padding-bottom: 1rem; }
+    .history-photo { width: 100%; margin-bottom: 2rem; }
+    .history-copy h3 { font-size: 34px; }
+}
+
+/* Architecture: editorial layout using the same colours and fonts. */
+.architecture-section, .discovery-section { padding: 5rem 7%; }
+.architecture-section { background-color: white; }
+.discovery-section { background-color: #f8f9f6; }
+.architecture-inner { max-width: 1200px; margin: 0 auto; }
+.architecture-inner h2 { font-size: 52px; margin: 0.5rem 0 3rem; }
+.architecture-intro { display: grid; grid-template-columns: 45fr 55fr; gap: 3rem; }
+.architecture-intro h3, .architecture-concept h3, .architecture-features h3 { font-size: 32px; margin-top: 0; }
+.architecture-inner p { font-size: 16px; line-height: 1.7; }
+.architecture-inner .eyebrow { font-size: 11px; }
+.architecture-photo { margin: 0; }
+.architecture-photo img { width: 100%; height: auto; display: block; }
+.architecture-photo figcaption { font-size: 13px; margin-top: 0.5rem; }
+.architecture-giuffre .architecture-intro { grid-template-columns: 55fr 45fr; }
+.architecture-louise .architecture-concept { background-color: #bfdbf7; }
+.architecture-concept { background-color: #e1e5f2; padding: 3rem; margin: 4rem 0; }
+.feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.feature-item { border-top: 1px solid #a9bcc4; padding-top: 1rem; }
+.architecture-inner .feature-number { font-size: 44px; line-height: 1; font-weight: bold; color: #3c647f; margin: 0 0 1rem; }
+.feature-item h4 { font-size: 20px; margin: 0; }
+.architecture-highlight { background-color: #022b3a; color: white; padding: 3rem; margin-top: 4rem; }
+.architecture-highlight h3 { font-size: 32px; margin: 0.5rem 0; }
+.architecture-highlight .eyebrow { color: #bfdbf7; }
+.architecture-sources { margin-top: 3rem; border-top: 1px solid #a9bcc4; padding-top: 1rem; }
+.architecture-sources summary { color: #022b3a; font-weight: bold; cursor: pointer; }
+.discovery-list { margin-top: 3rem; }
+.discovery-item { display: grid; grid-template-columns: 90px 1fr; gap: 2rem; border-top: 1px solid #a9bcc4; padding: 1.5rem 0; }
+.discovery-item h3 { margin: 0; font-size: 21px; }
+.discovery-item p { margin: 0.5rem 0; }
+.discovery-concept { background-color: #e1e5f2; padding: 2rem; margin-top: 2rem; }
+@media screen and (max-width: 800px) {
+    .architecture-section, .discovery-section { padding: 3rem 5%; }
+    .architecture-inner h2 { font-size: 34px; margin-bottom: 2rem; }
+    .architecture-intro, .architecture-giuffre .architecture-intro, .feature-grid { grid-template-columns: 1fr; }
+    .architecture-intro { gap: 2rem; }
+    .architecture-concept, .architecture-highlight { padding: 1.5rem; margin-top: 2rem; }
+    .architecture-intro h3, .architecture-concept h3, .architecture-features h3, .architecture-highlight h3 { font-size: 26px; }
+    .discovery-item { grid-template-columns: 55px 1fr; gap: 1rem; }
+}
+
+/* Smaller history photos beside shorter text. */
+.history-photo.small-photo { max-width: 320px; }
+@media screen and (max-width: 800px) {
+    .history-photo.small-photo { max-width: 100%; }
+}
+
+/* Keep the images balanced and consistent across library pages. */
+.history-photo, .history-photo.small-photo {
+    max-width: 320px;
+}
+.architecture-photo, .photo-hero {
+    max-width: 500px;
+}
+.content-inner .photo-slot {
+    max-width: 400px;
+}
+@media screen and (max-width: 800px) {
+    .architecture-photo, .photo-hero, .content-inner .photo-slot {
+        max-width: 100%;
+    }
+}
+
+/* Align history photos with the opening text on larger screens. */
+.history-photo {
+    margin-top: 6rem;
+}
+@media screen and (max-width: 800px) {
+    .history-photo {
+        margin-top: 1rem;
+    }
+}
+
+/* Use the full image column and keep the main sections aligned. */
+.architecture-photo {
+    width: 100%;
+    max-width: 100%;
+}
+.history-inner, .architecture-inner, .content-inner {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+@media screen and (max-width: 800px) {
+    .history-inner, .architecture-inner, .content-inner {
+        width: 100%;
+    }
+}

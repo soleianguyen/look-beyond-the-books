@@ -1,0 +1,1 @@
+Mở index.html trong trình duyệt. Bản đồ sử dụng Leaflet và OpenStreetMap, cần có kết nối Internet để tải thư viện, phông chữ và bản đồ. Năm vòng tròn có màu khác nhau tương ứng với năm thư viện trong danh sách. Chọn một thư viện trong danh sách hoặc trên bản đồ để xem thông tin. Có thể kéo và phóng to bản đồ. Các ô ARCHITECTURE IMAGE là hình giữ chỗ từ thiết kế.
