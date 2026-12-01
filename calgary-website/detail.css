@@ -288,3 +288,47 @@ footer .button.light { color: #022b3a; }
         width: 100%;
     }
 }
+
+/* Responsive layout for every library page */
+img { max-width: 100%; }
+.detail-hero > *, .history-event > *, .architecture-intro > *, .feature-grid > * { min-width: 0; }
+.library-content, .history-section, .architecture-section, .discovery-section, .detail-next { overflow-wrap: break-word; }
+@media screen and (max-width: 1100px) {
+    .nav { display: block; }
+    .nav div { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-top: 1rem; }
+    .nav div a { display: inline-block; margin: 0; padding: .45rem 0; }
+    .nav div a.button { padding: .75rem 1.1rem; }
+    .detail-links { grid-template-columns: repeat(3, 1fr); }
+}
+@media screen and (max-width: 800px) {
+    .nav { padding: 1.25rem 5%; }
+    .detail-hero, .detail-story, .library-content, .history-section, .architecture-section, .discovery-section, .detail-next { padding: 3rem 5%; }
+    .detail-hero h1 { line-height: 1.15; }
+    .photo-hero { margin-top: 2rem; }
+    .content-inner { display: flex; flex-direction: column-reverse; }
+    .content-inner .photo-slot { margin: 1.5rem 0 0; }
+    .history-event { display: block; }
+    .history-copy { width: 100%; padding: 0 0 1rem 1.5rem; }
+    .history-photo, .history-photo.small-photo { width: auto; max-width: 100%; margin: 0 0 2rem 1.5rem; }
+    .history-photo:empty { display: none; }
+    .history-copy h3 { font-size: 34px; }
+    .history-copy h4 { font-size: 19px; }
+    .architecture-intro, .architecture-giuffre .architecture-intro { grid-template-columns: 1fr; }
+    .architecture-concept, .architecture-highlight { padding: 1.5rem; margin: 2.5rem 0; }
+    .feature-grid { gap: 1.5rem; }
+    .detail-links { grid-template-columns: 1fr 1fr; }
+    footer { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    footer div { margin: 0; }
+}
+@media screen and (max-width: 480px) {
+    .nav div a, .nav div a.button { display: inline-block; margin: 0; }
+    .detail-hero h1 { font-size: 32px; }
+    .detail-story h2, .content-inner h2, .detail-next h2, .architecture-inner h2 { font-size: 26px; }
+    .architecture-intro h3, .architecture-concept h3, .architecture-features h3, .architecture-highlight h3 { font-size: 23px; }
+    .architecture-inner .feature-number { font-size: 38px; }
+    .history-copy h3 { font-size: 32px; }
+    .history-today { padding: 1.5rem; }
+    .detail-links { grid-template-columns: 1fr; }
+    footer { padding: 3rem 5%; gap: 1.5rem 1rem; }
+    footer h2 { font-size: 23px; }
+}
