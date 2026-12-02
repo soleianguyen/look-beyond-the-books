@@ -26,16 +26,32 @@
         <p class="eyebrow">05 / A VISUAL JOURNEY</p>
         <h2>SEE THE CITY<br>THROUGH ITS LIBRARIES.</h2>
         <p>Explore form, material, light, and landscape across all five locations.</p>
-        <a class="button light" href="#film-video">WATCH THE FILM ▶</a>
+        <a class="button light" href="https://www.youtube.com/watch?v=rH79fY-7q6o" target="_blank" rel="noopener">WATCH THE FILM ▶</a>
       </div>
       <div class="film-player">
-        <!-- Add src="assets/library-film.mp4" after placing the video in the assets folder. -->
-        <video id="film-video" controls width="700" height="394"></video>
-        <p>Video coming soon.</p>
+        <a id="film-video" class="film-play" href="https://www.youtube.com/watch?v=rH79fY-7q6o" target="_blank" rel="noopener" aria-label="Play the Calgary libraries film">
+          <img src="assets/film-thumbnail.webp" alt="Aerial view of Calgary Central Library" loading="lazy" width="800" height="450">
+          <span class="film-play-icon" aria-hidden="true">▶</span>
+        </a>
       </div>
     </section>
   </main>
   <footer><div><h2>LOOK BEYOND<br>THE BOOKS</h2><p>Discover Calgary through library architecture.</p></div><div><p class="eyebrow">EXPLORE</p><p><a href="#explore">Explore the Campaign</a></p><p><a href="#map">Interactive Map</a></p><p><a href="#about">About the Project</a></p></div><div><p class="eyebrow">LIBRARIES</p><p>Central Library</p><p>Memorial Park</p><p>Fish Creek</p><p>Louise Riley</p><p>Giuffre Family</p></div><a class="button light" href="#map">OPEN MAP ↗</a></footer>
+  <script>
+    const filmLink = document.querySelector('#film-video');
+    filmLink.addEventListener('click', function (event) {
+      if (location.protocol === 'http:' || location.protocol === 'https:') {
+        event.preventDefault();
+        const player = document.createElement('iframe');
+        player.src = 'https://www.youtube.com/embed/rH79fY-7q6o?autoplay=1';
+        player.title = 'Calgary libraries video';
+        player.referrerPolicy = 'strict-origin-when-cross-origin';
+        player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        player.allowFullscreen = true;
+        filmLink.replaceWith(player);
+      }
+    });
+  </script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="script.js"></script>
 </body>

@@ -145,3 +145,13 @@ img, video { max-width: 100%; }
     footer { grid-template-columns: 1fr 1fr; padding: 3rem 5%; gap: 1.5rem 1rem; }
     footer h2 { font-size: 23px; }
 }
+
+/* Responsive YouTube video */
+.film-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+
+/* Load the YouTube player only after the visitor selects Play. */
+.film-play { display: block; position: relative; overflow: hidden; background: #022b3a; aspect-ratio: 16 / 9; }
+.film-play img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.film-play-icon { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; width: 72px; height: 72px; padding-left: 4px; border-radius: 50%; background: white; color: #022b3a; font-size: 25px; }
+.film-play:hover .film-play-icon, .film-play:focus .film-play-icon { background: #bfdbf7; }
+.film-player iframe { background: #022b3a; }
