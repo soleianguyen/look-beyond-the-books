@@ -155,3 +155,12 @@ img, video { max-width: 100%; }
 .film-play-icon { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; width: 72px; height: 72px; padding-left: 4px; border-radius: 50%; background: white; color: #022b3a; font-size: 25px; }
 .film-play:hover .film-play-icon, .film-play:focus .film-play-icon { background: #bfdbf7; }
 .film-player iframe { background: #022b3a; }
+
+/* Library card photos */
+.library-card-image { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 20px; }
+.library-cards .placeholder { height: auto; aspect-ratio: 4 / 3; border-radius: 20px; }
+.library-cards > a { min-width: 0; }
+.film-play, .film-player iframe { border-radius: 20px; }
+@media screen and (max-width: 480px) {
+    .library-card-image, .library-cards .placeholder { aspect-ratio: 16 / 9; }
+}

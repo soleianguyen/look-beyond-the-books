@@ -332,3 +332,19 @@ img { max-width: 100%; }
     footer { padding: 3rem 5%; gap: 1.5rem 1rem; }
     footer h2 { font-size: 23px; }
 }
+
+/* Balanced photo sizes across all library pages */
+.photo-slot img, .history-photo img, .architecture-photo img {
+    border-radius: 18px;
+    object-fit: cover;
+}
+.photo-hero img { aspect-ratio: 16 / 10; }
+.history-photo img { aspect-ratio: 4 / 3; }
+.architecture-photo img { aspect-ratio: 4 / 3; }
+.detail-hero h1 { font-size: clamp(38px, 5vw, 58px); }
+.detail-story h2 { line-height: 1.3; }
+@media screen and (max-width: 800px) {
+    .photo-slot img, .history-photo img, .architecture-photo img { border-radius: 14px; }
+    .photo-hero img { aspect-ratio: 16 / 10; }
+    .history-photo { max-width: 500px; }
+}
