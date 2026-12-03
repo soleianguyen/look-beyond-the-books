@@ -445,3 +445,43 @@ img { max-width: 100%; }
 @media screen and (max-width: 800px) {
     .architecture-intro, .architecture-giuffre .architecture-intro { grid-template-columns: 1fr; }
 }
+
+/* A simple editorial row for the in-person guide. */
+.discovery-section .architecture-inner {
+    display: grid;
+    grid-template-columns: minmax(180px, 1fr) minmax(0, 3fr);
+    column-gap: 3rem;
+    align-items: start;
+}
+.discovery-section .architecture-inner > .eyebrow,
+.discovery-section .architecture-inner > h2,
+.discovery-section .architecture-inner > p { grid-column: 1; }
+.discovery-section .architecture-inner > h2 { margin: .3rem 0 .8rem; }
+.discovery-section .architecture-inner > p { margin-top: 0; }
+.discovery-section .discovery-list {
+    grid-column: 2;
+    grid-row: 1 / 5;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 0;
+}
+.discovery-section .discovery-item {
+    display: block;
+    min-width: 0;
+    padding: 1rem 0;
+}
+.discovery-section .discovery-item h3 { font-size: 17px; }
+.discovery-section .discovery-item p { overflow-wrap: normal; }
+.discovery-section .discovery-concept { grid-column: 1 / -1; }
+.history-event { align-items: flex-start; }
+.history-copy { flex: 1; min-width: 0; }
+.history-photo:empty { display: none; }
+@media screen and (max-width: 900px) {
+    .discovery-section .architecture-inner { display: block; }
+    .discovery-section .discovery-list { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1.5rem; }
+}
+@media screen and (max-width: 600px) {
+    .discovery-section .discovery-list { grid-template-columns: 1fr; gap: .5rem; }
+}
+footer .button { align-self: flex-start; }
