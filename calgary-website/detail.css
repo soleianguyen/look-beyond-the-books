@@ -544,3 +544,17 @@ footer .button { align-self: flex-start; }
 }
 
 .architecture-louise .louise-gallery .architecture-photo { max-width: none; }
+
+/* Balance the introductory text and image on library detail pages. */
+@media screen and (min-width: 801px) {
+  .architecture-intro, .architecture-giuffre .architecture-intro {
+    grid-template-columns: 55fr 45fr;
+    align-items: start;
+    gap: 2.5rem;
+  }
+  .architecture-intro .architecture-photo img {
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+  }
+}
