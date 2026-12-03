@@ -574,3 +574,14 @@ footer .button { align-self: flex-start; }
   .detail-mobile-menu { margin-left: auto; }
   .detail-mobile-menu summary { width: fit-content; margin-left: auto; }
 }
+
+/* Keep the logo and dropdown button together on small screens. */
+@media screen and (max-width: 900px) {
+  .nav { position: relative; z-index: 10; display: flex; flex-wrap: nowrap; align-items: center; gap: .5rem; }
+  .nav .brand { display: inline-flex; align-items: center; min-width: 0; font-size: clamp(10px, 3vw, 15px); white-space: nowrap; }
+  .nav .brand img { width: 24px; flex-shrink: 0; margin-right: .4rem; }
+  .detail-mobile-menu, .detail-mobile-menu[open] { position: relative; width: auto; flex-shrink: 0; margin-left: auto; }
+  .detail-mobile-menu summary { padding: .55rem .75rem; font-size: 11px; }
+  .nav .menu-links { display: block; position: absolute; right: 0; top: calc(100% + .5rem); width: 220px; max-width: calc(100vw - 2rem); margin: 0; padding: .4rem 1rem; background: #022b3a; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,.2); }
+  .nav .menu-links a { display: block; margin: 0; padding: .7rem 0; color: white; }
+}
