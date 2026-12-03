@@ -268,3 +268,9 @@ footer { border-top: 1px solid #66808a; }
 
 /* Space the card titles after removing their decorative numbers. */
 .library-cards > a > h3 { margin-top: 1rem; }
+
+/* Keep the menu button on the right, including when it is open. */
+@media screen and (max-width: 800px) {
+  .mobile-menu { margin-left: auto; }
+  .mobile-menu summary { width: fit-content; margin-left: auto; }
+}

@@ -568,3 +568,9 @@ footer .button { align-self: flex-start; }
   .detail-mobile-menu a { display: block; padding: .7rem .25rem; border-bottom: 1px solid #52707b; }
   .detail-mobile-menu a[aria-current="page"] { font-weight: bold; }
 }
+
+/* Keep the menu button on the right, including when it is open. */
+@media screen and (max-width: 900px) {
+  .detail-mobile-menu { margin-left: auto; }
+  .detail-mobile-menu summary { width: fit-content; margin-left: auto; }
+}
