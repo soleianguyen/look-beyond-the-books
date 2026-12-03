@@ -558,3 +558,11 @@ footer .button { align-self: flex-start; }
     object-fit: cover;
   }
 }
+
+/* Align section labels with the top edge of their photographs. */
+@media screen and (min-width: 801px) {
+  .central-overview { align-items: start; }
+  .central-overview > div > .eyebrow { margin-top: 0; }
+  .architecture-intro > div > .eyebrow,
+  .louise-copy > .eyebrow { margin-top: 0; }
+}
