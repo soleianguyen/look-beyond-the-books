@@ -566,3 +566,13 @@ footer .button { align-self: flex-start; }
   .architecture-intro > div > .eyebrow,
   .louise-copy > .eyebrow { margin-top: 0; }
 }
+
+/* Keep overview photographs in proportion with their text. */
+@media screen and (min-width: 801px) {
+  .central-overview {
+    grid-template-columns: minmax(0, 450px) minmax(0, 600px);
+    justify-content: center;
+    gap: 3rem;
+  }
+  .central-overview img { height: auto; aspect-ratio: 2 / 1; }
+}
