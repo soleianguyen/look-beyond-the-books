@@ -576,3 +576,8 @@ footer .button { align-self: flex-start; }
   }
   .central-overview img { height: auto; aspect-ratio: 2 / 1; }
 }
+
+/* Text-only introduction to each library's history. */
+.central-overview { display: block; }
+.central-overview > div { max-width: 1200px; margin: 0 auto; }
+.central-overview p:last-child { max-width: 900px; }
