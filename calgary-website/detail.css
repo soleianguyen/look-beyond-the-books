@@ -485,3 +485,21 @@ img { max-width: 100%; }
     .discovery-section .discovery-list { grid-template-columns: 1fr; gap: .5rem; }
 }
 footer .button { align-self: flex-start; }
+
+/* Balance groups of four and five without leaving a single item on the last row. */
+@media screen and (min-width: 901px) {
+    .discovery-section .discovery-list.items-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .discovery-section .discovery-list.items-5,
+    .feature-grid.items-5 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .discovery-list.items-5 > .discovery-item,
+    .feature-grid.items-5 > .feature-item { grid-column: span 2; }
+    .discovery-list.items-5 > .discovery-item:nth-child(n+4),
+    .feature-grid.items-5 > .feature-item:nth-child(n+4) { grid-column: span 3; }
+}
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .discovery-section .discovery-list.items-5 > .discovery-item:last-child,
+    .feature-grid.items-5 > .feature-item:last-child { grid-column: 1 / -1; }
+}
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .feature-grid.items-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
