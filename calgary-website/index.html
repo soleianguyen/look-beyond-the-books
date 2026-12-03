@@ -10,7 +10,7 @@
 </head>
 <body>
   <header id="home">
-    <nav class="nav"><a class="brand" href="#home"><img src="assets/logo.webp" alt=""> LOOK BEYOND THE BOOKS</a><div><a href="#explore">EXPLORE</a><a href="#map">MAP</a><a href="#libraries">LIBRARIES</a><a href="#about">ABOUT</a></div></nav>
+    <nav class="nav"><a class="brand" href="#home"><img src="assets/logo.webp" alt=""> LOOK BEYOND THE BOOKS</a><div class="desktop-links"><a href="#explore">EXPLORE</a><a href="#map">MAP</a><a href="#libraries">LIBRARIES</a><a href="#about">ABOUT</a></div><details class="mobile-menu"><summary>MENU</summary><a href="#explore">EXPLORE</a><a href="#map">MAP</a><a href="#libraries">LIBRARIES</a><a href="#about">ABOUT</a></details></nav>
     <div class="hero"><p class="eyebrow">CALGARY / ARCHITECTURE / DISCOVERY</p><h1>DISCOVER CALGARY<br>THROUGH ITS LIBRARIES</h1><p>Explore five Calgary libraries through architecture, history, community, and place. Use the interactive map to begin your self-guided discovery.</p><a class="button light" href="#map">EXPLORE CALGARY</a><p class="eyebrow hero-note">5 FEATURED LIBRARIES &nbsp; • &nbsp; SELF-GUIDED EXPLORATION &nbsp; • &nbsp; ARCHITECTURE GUIDE</p>
     <div class="hero-cards"><a href="#map"><span>01</span><h3>EXPLORE BY MAP</h3><p>Use the interactive map to find all five libraries across Calgary.</p></a><a href="#libraries"><span>02</span><h3>EXPLORE BY LIBRARY</h3><p>Choose a library and discover its architecture, story, and defining features.</p></a><a href="#libraries"><span>03</span><h3>FEATURED LIBRARIES</h3><p>Begin with five distinct Calgary libraries, each offering a different architectural perspective.</p></a></div></div>
   </header>
@@ -37,6 +37,10 @@
   </main>
   <footer><div><h2>LOOK BEYOND<br>THE BOOKS</h2><p>Discover Calgary through library architecture.</p></div><div><p class="eyebrow">EXPLORE</p><p><a href="#explore">Explore the Campaign</a></p><p><a href="#map">Interactive Map</a></p><p><a href="#about">About the Project</a></p></div><div><p class="eyebrow">LIBRARIES</p><p>Central Library</p><p>Memorial Park</p><p>Fish Creek</p><p>Louise Riley</p><p>Giuffre Family</p></div><a class="button light" href="#map">OPEN MAP</a></footer>
   <script>
+    const mobileMenu = document.querySelector('.mobile-menu');
+    mobileMenu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () { mobileMenu.open = false; });
+    });
     const filmLink = document.querySelector('#film-video');
     filmLink.addEventListener('click', function (event) {
       if (location.protocol === 'http:' || location.protocol === 'https:') {

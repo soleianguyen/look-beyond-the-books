@@ -164,3 +164,17 @@ img, video { max-width: 100%; }
 @media screen and (max-width: 480px) {
     .library-card-image, .library-cards .placeholder { aspect-ratio: 16 / 9; }
 }
+
+/* Mobile navigation and library cards */
+.mobile-menu { display: none; }
+@media screen and (max-width: 800px) {
+    .nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+    .nav .desktop-links { display: none; }
+    .mobile-menu { display: block; }
+    .mobile-menu summary { list-style: none; cursor: pointer; border: 1px solid white; border-radius: 24px; padding: .65rem 1rem; font-weight: bold; }
+    .mobile-menu summary::-webkit-details-marker { display: none; }
+    .mobile-menu[open] { width: 100%; }
+    .mobile-menu a { display: block; padding: .8rem 0; border-bottom: 1px solid #3c647f; }
+    .library-cards { grid-template-columns: 1fr; }
+    .library-cards > a { min-height: 0; }
+}
