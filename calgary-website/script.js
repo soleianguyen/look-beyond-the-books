@@ -12,11 +12,11 @@ const libraryDetails = document.querySelector('#library-details');
 const onlineMap = document.querySelector('#online-map');
 
 // Each circle has its own coordinates and colour.
-const centralMarker = L.circleMarker([51.0453, -114.0549], {radius: 11, color: '#ffffff', weight: 2, fillColor: '#006980', fillOpacity: 1}).addTo(map).bindPopup('01 Central Library<br>800 3 St SE, Calgary, AB T2G 2E7');
-const memorialMarker = L.circleMarker([51.040603, -114.068351], {radius: 11, color: '#ffffff', weight: 2, fillColor: '#9b4438', fillOpacity: 1}).addTo(map).bindPopup('02 Memorial Park Library<br>1221 2 Street SW, Calgary, AB T2R 0W5');
-const fishMarker = L.circleMarker([50.95177, -114.06091], {radius: 11, color: '#ffffff', weight: 2, fillColor: '#39723f', fillOpacity: 1}).addTo(map).bindPopup('03 Fish Creek Library<br>11161 Bonaventure Drive SE, Calgary, AB T2J 6S1');
-const louiseMarker = L.circleMarker([51.065467, -114.104388], {radius: 11, color: '#ffffff', weight: 2, fillColor: '#76519a', fillOpacity: 1}).addTo(map).bindPopup('04 Louise Riley Library<br>1904 14 Ave NW, Calgary, AB T2N 1M5');
-const giuffreMarker = L.circleMarker([51.02552, -114.09515], {radius: 11, color: '#ffffff', weight: 2, fillColor: '#9b6500', fillOpacity: 1}).addTo(map).bindPopup('05 Giuffre Family Library<br>3223 14 Street SW, Calgary, AB T2T 3V8');
+const centralMarker = L.circleMarker([51.0453, -114.0549], {radius: 11, color: '#ffffff', weight: 2, fillColor: '#006980', fillOpacity: 1}).addTo(map).bindPopup('Central Library<br>800 3 St SE, Calgary, AB T2G 2E7');
+const memorialMarker = L.circleMarker([51.040603, -114.068351], {radius: 11, color: '#ffffff', weight: 2, fillColor: '#9b4438', fillOpacity: 1}).addTo(map).bindPopup('Memorial Park Library<br>1221 2 Street SW, Calgary, AB T2R 0W5');
+const fishMarker = L.circleMarker([50.95177, -114.06091], {radius: 11, color: '#ffffff', weight: 2, fillColor: '#39723f', fillOpacity: 1}).addTo(map).bindPopup('Fish Creek Library<br>11161 Bonaventure Drive SE, Calgary, AB T2J 6S1');
+const louiseMarker = L.circleMarker([51.065467, -114.104388], {radius: 11, color: '#ffffff', weight: 2, fillColor: '#76519a', fillOpacity: 1}).addTo(map).bindPopup('Louise Riley Library<br>1904 14 Ave NW, Calgary, AB T2N 1M5');
+const giuffreMarker = L.circleMarker([51.02552, -114.09515], {radius: 11, color: '#ffffff', weight: 2, fillColor: '#9b6500', fillOpacity: 1}).addTo(map).bindPopup('Giuffre Family Library<br>3223 14 Street SW, Calgary, AB T2T 3V8');
 
 // Clicking a library updates the information and opens its marker.
 function central() {
