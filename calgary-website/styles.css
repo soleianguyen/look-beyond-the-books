@@ -178,3 +178,9 @@ img, video { max-width: 100%; }
     .library-cards { grid-template-columns: 1fr; }
     .library-cards > a { min-height: 0; }
 }
+
+/* Keep the footer links together on smaller screens. */
+@media screen and (max-width: 800px) {
+    footer > div:first-child { grid-column: 1 / -1; }
+    footer .button { justify-self: start; }
+}
