@@ -359,3 +359,7 @@ img { max-width: 100%; }
     .detail-nav .brand { margin-bottom: 0.5rem; }
     .detail-nav div { gap: 0.4rem 1.25rem; }
 }
+
+@media screen and (max-width: 800px) {
+    footer .button { width: auto; justify-self: start; padding: .7rem 1rem; }
+}
