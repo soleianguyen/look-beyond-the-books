@@ -503,3 +503,26 @@ footer .button { align-self: flex-start; }
 @media screen and (min-width: 601px) and (max-width: 900px) {
     .feature-grid.items-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Shared library cover and page-specific image balance */
+.detail-hero { position: relative; display: flex; align-items: center; min-height: 460px; background: #022b3a; color: white; overflow: hidden; }
+.detail-hero > div { position: relative; z-index: 1; width: 100%; max-width: 680px; padding: 5rem 7%; }
+.detail-hero .eyebrow, .detail-hero .detail-map-link { color: #d6eaff; }
+.detail-hero .photo-hero { position: absolute; inset: 0; width: 100%; height: 100%; }
+.detail-hero .photo-hero img { width: 100%; height: 100%; object-fit: cover; opacity: .42; }
+.detail-hero figcaption { z-index: 1; }
+.architecture-louise .architecture-intro { grid-template-columns: 1fr 1fr; align-items: start; }
+.architecture-louise .architecture-photo { max-width: 500px; }
+.concept-photo { margin: -1rem 0 3rem; }
+.concept-photo img { display: block; width: 100%; max-height: 420px; object-fit: cover; border-radius: 16px; }
+.concept-photo figcaption { margin-top: .5rem; font-size: 13px; }
+.giuffre-overview > div > p:not(.eyebrow) { font-size: 1.2rem; line-height: 1.65; }
+@media screen and (max-width: 800px) {
+ .detail-hero { display: flex; min-height: 390px; }
+ .detail-hero > div { padding: 4rem 5%; }
+ .detail-hero .photo-hero { position: absolute; margin: 0; }
+ .detail-hero .photo-hero img { height: 100%; min-height: 0; aspect-ratio: auto; }
+ .architecture-louise .architecture-intro { grid-template-columns: 1fr; }
+ .architecture-louise .architecture-photo { max-width: none; }
+ .giuffre-overview > div > p:not(.eyebrow) { font-size: 1.05rem; }
+}
