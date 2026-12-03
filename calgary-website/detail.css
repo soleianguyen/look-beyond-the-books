@@ -348,3 +348,14 @@ img { max-width: 100%; }
     .photo-hero img { aspect-ratio: 16 / 10; }
     .history-photo { max-width: 500px; }
 }
+
+/* Match the navigation on the home page. */
+.detail-nav { background-color: #022b3a; color: white; gap: 2rem; }
+.detail-nav a { color: white; }
+.detail-nav .brand { display: inline-flex; align-items: center; flex-shrink: 0; }
+.detail-nav .brand img { width: 32px; height: auto; margin-right: 0.5rem; }
+.detail-nav .button { background-color: transparent; border: 1px solid white; margin-top: 0; }
+@media screen and (max-width: 1100px) {
+    .detail-nav .brand { margin-bottom: 0.5rem; }
+    .detail-nav div { gap: 0.4rem 1.25rem; }
+}
