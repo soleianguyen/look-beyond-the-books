@@ -581,3 +581,17 @@ footer .button { align-self: flex-start; }
 .central-overview { display: block; }
 .central-overview > div { max-width: 1200px; margin: 0 auto; }
 .central-overview p:last-child { max-width: 900px; }
+
+/* Compact library navigation on smaller screens. */
+.detail-mobile-menu { display: none; }
+@media screen and (max-width: 900px) {
+  .detail-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+  .detail-nav .brand { margin: 0; }
+  .detail-nav .detail-desktop-links { display: none; }
+  .detail-mobile-menu { display: block; position: relative; }
+  .detail-mobile-menu summary { cursor: pointer; list-style: none; padding: .7rem 1rem; border: 1px solid white; border-radius: 30px; font-weight: bold; }
+  .detail-mobile-menu summary::-webkit-details-marker { display: none; }
+  .detail-mobile-menu[open] { width: 100%; }
+  .detail-mobile-menu a { display: block; padding: .7rem .25rem; border-bottom: 1px solid #52707b; }
+  .detail-mobile-menu a[aria-current="page"] { font-weight: bold; }
+}
