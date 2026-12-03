@@ -526,3 +526,21 @@ footer .button { align-self: flex-start; }
  .architecture-louise .architecture-photo { max-width: none; }
  .giuffre-overview > div > p:not(.eyebrow) { font-size: 1.05rem; }
 }
+
+/* Louise Riley: text and photographs share the available space. */
+.louise-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: stretch; margin-bottom: 3rem; }
+.louise-copy { min-width: 0; }
+.louise-copy h3 { font-size: 25px; margin-top: 0; }
+.louise-copy .architecture-concept { margin: 2rem 0 0; }
+.louise-gallery { position: relative; min-width: 0; display: grid; grid-template-rows: 1fr 1fr; gap: 1rem; }
+.louise-gallery figure { position: relative; margin: 0; max-width: none; min-height: 0; display: flex; flex-direction: column; }
+.louise-gallery img { position: absolute; inset: 0 0 1.5rem; width: 100%; height: calc(100% - 1.5rem); object-fit: cover; border-radius: 14px; }
+.louise-gallery figcaption { margin-top: auto; font-size: 13px; }
+@media screen and (max-width: 800px) {
+ .louise-layout { grid-template-columns: 1fr; }
+ .louise-gallery { grid-template-rows: auto; }
+ .louise-gallery img { position: static; height: auto; aspect-ratio: 16 / 9; }
+ .louise-gallery figcaption { margin-top: .5rem; }
+}
+
+.architecture-louise .louise-gallery .architecture-photo { max-width: none; }
