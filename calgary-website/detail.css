@@ -60,11 +60,6 @@ a:hover { text-decoration: underline; }
 .detail-story h2 { max-width: 900px; font-size: 32px; }
 .library-content { padding: 4rem 7%; background-color: white; }
 .library-content:nth-child(even) { background-color: #f8f9f6; }
-.content-inner { max-width: 850px; margin: 0 auto; }
-.content-inner h2 { margin-top: 0; margin-bottom: 2rem; }
-.content-inner h3 { margin-top: 2rem; margin-bottom: 0.5rem; font-size: 1.2rem; }
-.content-inner p { line-height: 180%; margin-top: 0.5rem; margin-bottom: 1rem; }
-.content-inner .source-note { font-size: 0.9rem; margin-bottom: 0.25rem; }
 .detail-next { padding: 5rem 7%; background-color: white; }
 .detail-links { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 1fr; gap: 1rem; }
 .detail-links a { background-color: #f0f5fa; border: 1px solid #bfdbf7; border-radius: 22px; padding: 1.5rem; }
@@ -108,7 +103,7 @@ footer .button.light { color: #022b3a; }
 }
 @media screen and (max-width: 400px) {
     .detail-hero h1 { font-size: 32px; }
-    .detail-story h2, .content-inner h2, .detail-next h2 { font-size: 24px; }
+    .detail-story h2, .detail-next h2 { font-size: 24px; }
     .detail-links { grid-template-columns: 1fr; }
 }
 
@@ -117,7 +112,7 @@ footer .button.light { color: #022b3a; }
     .nav div a { display: block; margin: 0.75rem 0; }
     .nav div a.button { display: inline-block; }
     .detail-hero h1 { font-size: 32px; }
-    .detail-story h2, .content-inner h2, .detail-next h2 { font-size: 24px; }
+    .detail-story h2, .detail-next h2 { font-size: 24px; }
     .detail-links { grid-template-columns: 1fr; }
 }
 
@@ -134,44 +129,13 @@ footer .button.light { color: #022b3a; }
 .photo-slot { background-color: transparent; border-radius: 0; padding: 0; }
 .photo-slot img { background-color: #3c647f; }
 
-/* Text on the left and the photo on the right. */
-.content-inner {
-    max-width: 1200px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 3rem;
-}
-.content-inner .photo-slot { margin: 0; }
-@media screen and (max-width: 800px) {
-    .content-inner { display: block; }
-    .content-inner .photo-slot { margin-top: 2rem; }
-}
-
-/* Float the image right so long text continues underneath it. */
-.content-inner { display: block; }
-.content-inner .photo-slot {
-    float: right;
-    width: 48%;
-    margin: 0 0 1.5rem 3%;
-}
-.clear-photo { clear: both; }
-@media screen and (max-width: 800px) {
-    .content-inner { display: flex; flex-direction: column-reverse; }
-    .content-inner .photo-slot {
-        float: none;
-        width: 100%;
-        margin: 2rem 0 0;
-    }
-}
-
 /* Giuffre Library history timeline */
 .history-section { background-color: #f8f9f6; padding: 5rem 7%; }
 .history-inner { max-width: 1200px; margin: 0 auto; }
 .history-inner h2 { margin: 0.5rem 0; }
 .history-timeline { border-top: 1px solid #a9bcc4; margin-top: 2rem; padding-top: 2rem; }
 .history-event { display: flex; gap: 3rem; }
-.history-copy { position: relative; width: 52%; border-left: 1px solid #84a5b6; padding: 0 1rem 3rem 2rem; }
-.history-dot { position: absolute; top: 0.3rem; left: -0.4rem; width: 0.8rem; height: 0.8rem; border: 2px solid #3c647f; border-radius: 50%; background-color: #f8f9f6; }
+.history-copy { width: 52%; border-left: 1px solid #84a5b6; padding: 0 1rem 3rem 2rem; }
 .history-copy h3 { color: #3c647f; font-size: 42px; line-height: 1; margin: 0 0 0.5rem; }
 .history-copy h4 { font-size: 21px; margin: 0 0 0.75rem; }
 .history-copy p { line-height: 1.6; }
@@ -214,10 +178,7 @@ footer .button.light { color: #022b3a; }
 .architecture-highlight { background-color: #022b3a; color: white; padding: 3rem; margin-top: 4rem; }
 .architecture-highlight h3 { font-size: 32px; margin: 0.5rem 0; }
 .architecture-highlight .eyebrow { color: #bfdbf7; }
-.architecture-sources { margin-top: 3rem; border-top: 1px solid #a9bcc4; padding-top: 1rem; }
-.architecture-sources summary { color: #022b3a; font-weight: bold; cursor: pointer; }
 .discovery-list { margin-top: 3rem; }
-.discovery-item { display: grid; grid-template-columns: 90px 1fr; gap: 2rem; border-top: 1px solid #a9bcc4; padding: 1.5rem 0; }
 .discovery-item h3 { margin: 0; font-size: 21px; }
 .discovery-item p { margin: 0.5rem 0; }
 .discovery-concept { background-color: #e1e5f2; padding: 2rem; margin-top: 2rem; }
@@ -228,7 +189,6 @@ footer .button.light { color: #022b3a; }
     .architecture-intro { gap: 2rem; }
     .architecture-concept, .architecture-highlight { padding: 1.5rem; margin-top: 2rem; }
     .architecture-intro h3, .architecture-concept h3, .architecture-features h3, .architecture-highlight h3 { font-size: 26px; }
-    .discovery-item { grid-template-columns: 55px 1fr; gap: 1rem; }
 }
 
 /* Smaller history photos beside shorter text. */
@@ -244,11 +204,8 @@ footer .button.light { color: #022b3a; }
 .architecture-photo, .photo-hero {
     max-width: 500px;
 }
-.content-inner .photo-slot {
-    max-width: 400px;
-}
 @media screen and (max-width: 800px) {
-    .architecture-photo, .photo-hero, .content-inner .photo-slot {
+    .architecture-photo, .photo-hero {
         max-width: 100%;
     }
 }
@@ -268,13 +225,13 @@ footer .button.light { color: #022b3a; }
     width: 100%;
     max-width: 100%;
 }
-.history-inner, .architecture-inner, .content-inner {
+.history-inner, .architecture-inner {
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
 }
 @media screen and (max-width: 800px) {
-    .history-inner, .architecture-inner, .content-inner {
+    .history-inner, .architecture-inner {
         width: 100%;
     }
 }
@@ -295,8 +252,6 @@ img { max-width: 100%; }
     .detail-hero, .detail-story, .library-content, .history-section, .architecture-section, .discovery-section, .detail-next { padding: 3rem 5%; }
     .detail-hero h1 { line-height: 1.15; }
     .photo-hero { margin-top: 2rem; }
-    .content-inner { display: flex; flex-direction: column-reverse; }
-    .content-inner .photo-slot { margin: 1.5rem 0 0; }
     .history-event { display: block; }
     .history-copy { width: 100%; padding: 0 0 1rem 1.5rem; }
     .history-photo, .history-photo.small-photo { width: auto; max-width: 100%; margin: 0 0 2rem 1.5rem; }
@@ -313,7 +268,7 @@ img { max-width: 100%; }
 @media screen and (max-width: 480px) {
     .nav div a, .nav div a.button { display: inline-block; margin: 0; }
     .detail-hero h1 { font-size: 32px; }
-    .detail-story h2, .content-inner h2, .detail-next h2, .architecture-inner h2 { font-size: 26px; }
+    .detail-story h2, .detail-next h2, .architecture-inner h2 { font-size: 26px; }
     .architecture-intro h3, .architecture-concept h3, .architecture-features h3, .architecture-highlight h3 { font-size: 23px; }
     .architecture-inner .feature-number { font-size: 38px; }
     .history-copy h3 { font-size: 32px; }
@@ -391,7 +346,6 @@ img { max-width: 100%; }
 .architecture-inner .feature-number { font-size: 22px; }
 .architecture-inner p { font-size: 15px; }
 .discovery-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 2rem; }
-.discovery-item { display: block; }
 .discovery-item h3 { font-size: 17px; }
 .detail-next { background: #e1effa; padding-top: 3rem; padding-bottom: 4rem; }
 .detail-next h2 { font-size: 27px; margin: .5rem 0 1.5rem; }
@@ -564,7 +518,6 @@ footer .button { align-self: flex-start; }
   .detail-mobile-menu { display: block; position: relative; }
   .detail-mobile-menu summary { cursor: pointer; list-style: none; padding: .7rem 1rem; border: 1px solid white; border-radius: 30px; font-weight: bold; }
   .detail-mobile-menu summary::-webkit-details-marker { display: none; }
-  .detail-mobile-menu[open] { width: 100%; }
   .detail-mobile-menu a { display: block; padding: .7rem .25rem; border-bottom: 1px solid #52707b; }
   .detail-mobile-menu a[aria-current="page"] { font-weight: bold; }
 }
